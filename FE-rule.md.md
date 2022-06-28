@@ -57,8 +57,8 @@ tranform, transition, animation
 기타   
 
 ## code review
-석우 => 대균
-대균 => 용우
-용우 => 석우
+석우 => 대균   
+대균 => 용우   
+용우 => 석우   
 
 code convention 오류 적발시 1회 경고
