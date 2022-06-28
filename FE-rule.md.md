@@ -8,12 +8,12 @@ Git Flow 방식 사용
 
 
 ## 커밋 메시지 룰
-add : 새로운 기능 추가
-edit : 코드를 수정한 경우 (JS => TS)   
-fix : 버그 수정   
-style edit : css style code 수정   
-refactor : 코드 리팩토링   
-PR : pull request   
+추가 : 새로운 기능 추가
+수정 : 코드를 수정한 경우 (JS => TS)   
+오류수정 : 버그 수정   
+스타일 변경 : css style code 수정   
+기능개선 : 코드 리팩토링
+pull : pull   
 
 
 ## redux   
