@@ -17,18 +17,12 @@ pull : pull
 
 
 ## redux   
+클라이언트 관리 데이터(클라이언트 상태)는 redux를 사용하여 관리   
 action : const SET_LOGIN = "user/SET_LOGIN" 형태로 작성   
-thunk : 함수 이름 앞에 __ 붙이기   
-
-thunk 함수   
-`export const __함수이름 = () => {   
-	return async function (dispatch, getState){   
-		어쩌고   
-	}   
-}`
-
 액션 생성함수 parameter는 payload   
-
+   
+## react-query   
+server와 통신하여 관리하는 데이터(서버 상태)는 react-query 사용     
 
 ## styled-components   
 컴포넌트 이름 앞에 St 붙이기   
